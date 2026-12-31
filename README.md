@@ -165,7 +165,7 @@ validation and lessons learned.
 | Project | Technologies | Status |
 |---|---|---|
 | [Isolated Cybersecurity Home Lab](https://github.com/JavierMora2025/Cybersecurity-Home-Labs/tree/main/01-Isolated-Cybersecurity-Lab) | VMware, Linux, TCP/IP | ✅ Completed |
-| Network Traffic Analysis | Wireshark | 📋 Planned |
+| [Network Traffic Analysis with Wireshark](./02-Wireshark-Network-Traffic-Analysis/) | Wireshark, ARP, ICMP, UDP, NetBIOS | ✅ Completed |
 | Security Monitoring | Wazuh | 📋 Planned |
 | Cloud Threat Detection | AWS GuardDuty | 📋 Planned |
 | Cloud Incident Investigation | AWS CloudTrail | 📋 Planned |
